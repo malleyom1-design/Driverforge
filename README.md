@@ -1,5 +1,9 @@
 # DriverForge - free Windows driver updater
 
+## Download
+
+**[Download DriverForge.exe (latest release)](https://github.com/malleyom1-design/Driverforge/releases/latest)** - no Python needed. The EXE is unsigned, so Windows SmartScreen may warn on first run.
+
 DriverForge is a free, open-source Windows 11 program in the spirit of UniGetUI,
 but focused on drivers. It:
 
